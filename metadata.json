@@ -1,0 +1,6 @@
+{
+  "name": "Web Application & API Security Dashboard",
+  "description": "A comprehensive real-time security dashboard for monitoring API requests, analyzing active security alerts, visualizing live cyber attacks, scanning vulnerabilities, and assessing AI-powered risk scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
